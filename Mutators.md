@@ -1,5 +1,3 @@
-## Mutators
-
 When configuring messages you can use mutators that will be executed on each send/publish/sendlocal or in case of incoming messages before the handler will be triggered. This enables you to alter the incoming or outgoing message context as you see fit.
 
 ```go
